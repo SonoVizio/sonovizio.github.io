@@ -40,3 +40,21 @@ Develop a stable, non-semantic visual-to-auditory code for active exploration of
 - Continuous AudioWorklet playback morphs periodic wave tables while retaining a sample index. Browsers without AudioWorklet support use the previous crossfade. This should reduce restart artifacts but does not establish perceptual continuity.
 - Test blocks reuse the exploration engine through the dedicated tests URL. They are pilot two-choice tasks, not a clinical assessment. Practice is unscored. The transfer contexts are synthetic; they do not establish real-world generalization. Response time includes exploration and is not an audio-calibrated reaction time. Scores are stored locally.
 - Technical waveform differences and spectral-bin counts are not human discriminability metrics. No claim of vision-equivalent information capacity is made.
+
+
+## Iteration 2 — pilot feedback and updated protocol
+
+One sighted developer completed eight blocks (160 trials) on December 4, 2026. The first four blocks were confounded by attention resetting to the center on every trial and by scrolling between the stimulus and response controls. In those four blocks, all 17 trials with a different final and initial attention coordinate were correct. This is a retrospective observation, not an unbiased performance estimate. In later blocks, B scored 20/20 in simple search and 20/20 in cluttered search; A scored 20/20 in repeated cluttered search; D scored 16/20 in cluttered color binding. Different practice histories and settings prevent a fair comparison of the encoders. The search task can be solved through local detection without identifying color or form.
+
+The next tests prioritize the information actually decoded, not merely acoustic change:
+
+- Color: four labeled references, blind practice, then randomized four-choice trials with overlapping brightness variation.
+- Shape: four equal-area approximate shapes, with randomized colors and variations in position and size.
+- Layout and picture: four global layouts or four familiar drawings; the latter evaluates recognition of known categories, not arbitrary unseen photographs.
+- Pointing: locate a specified colored cell, chart bar, or green leaf, then confirm the attention location. Record accuracy, coordinate error and exploration trajectory.
+- Periphery-only: hold attention at the center, restrict the visual model to the selected peripheral scale, and render the outer contribution. A uses its coefficient-center approximation; B and D use the masked global field. This is not an exact reconstruction of an independently isolated peripheral channel in original B. Compare combined and peripheral-only with matched settings.
+- Training: labeled audible examples, blind practice with feedback, and scored blocks with optional feedback (off by default). Keep training and evaluation results separate.
+
+Attention position is now preserved between combined-scene trials; absolute numpad anchors and Home provide a known location. A gamepad stick can be mapped to absolute image coordinates, with its first button confirming a pointing response. Gamepad compatibility and ergonomics are unverified. A tactile absolute pointing surface, head direction, gesture tracking, eye tracking and optional HRTF attention location are distinct hardware hypotheses. Compare them separately before selecting a device interaction.
+
+The newer test protocol retains the earlier results, but do not pool version 1 and version 2 response times. Scored settings are locked within a block; movement, confirmation location and elapsed time are logged. The code is still experimental and requires actual browser and human listening validation.
